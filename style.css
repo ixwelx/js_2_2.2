@@ -1,0 +1,11 @@
+#box {
+    width: 500px;
+    height: 500px;
+    border: 1px solid;
+}
+.conteiner {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
